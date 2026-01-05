@@ -1,0 +1,155 @@
+
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Lễ Vu Quy | Vân Anh & Cao Thụ</title>
+  <meta name="description" content="Thiệp cưới online" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Quicksand:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="container">
+    <header class="hero photo reveal" id="home">
+      <div class="subtitle">Lễ Vu Quy</div>
+      <div class="names">Vân Anh <span class="amp">&amp;</span> Cao Thụ</div>
+      <div class="dateplace">Chủ nhật • 18/01/2026 • Luxury Palace Gò Vấp</div>
+      <div class="countdown" aria-label="Đếm ngược">
+        <div class="cd-box"><div class="cd-num" id="cd-day">--</div><div>ngày</div></div>
+        <div class="cd-box"><div class="cd-num" id="cd-hour">--</div><div>giờ</div></div>
+        <div class="cd-box"><div class="cd-num" id="cd-min">--</div><div>phút</div></div>
+        <div class="cd-box"><div class="cd-num" id="cd-sec">--</div><div>giây</div></div>
+      </div>
+      <div style="margin-top:16px">
+        <a class="btn" href="#rsvp">Xác nhận tham dự</a>
+        <a class="btn ghost" href="#map">Xem bản đồ</a>
+      </div>
+      <button class="audio-ctrl" id="audio-toggle" title="Phát/Tạm dừng nhạc"><span class="note">♪</span></button>
+      <audio id="bg-audio" preload="auto" loop>
+        <source src="assets/music.mp3" type="audio/mpeg" />
+      </audio>
+    </header>
+
+    <section class="grid" id="invite">
+      <article class="card reveal">
+        <h2 class="section-title">Thư mời</h2>
+        <p class="section-sub">Trân trọng kính mời anh/chị đến chung vui cùng chúng em trong ngày trọng đại.</p>
+        <div class="details">
+          <div class="box block">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 6l2-2 2 2"/><circle cx="12" cy="14" r="7"/></svg></div>
+            <div>
+              <strong>Lễ Vu Quy</strong>
+              <div>08:00 • Chủ nhật, 18/01/2026</div>
+              <div>Tại tư gia nhà Gái — [Địa điểm]</div>
+            </div>
+          </div>
+          <div class="box block">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 3v9a4 4 0 0 0 8 0V3"/><path d="M15 3v9"/><path d="M4 21h10"/></svg></div>
+            <div>
+              <strong>Tiệc thân mật</strong>
+              <div>17:30 • Chủ nhật, 18/01/2026</div>
+              <div>Luxury Palace Gò Vấp — [Địa chỉ]</div>
+            </div>
+          </div>
+        </div>
+      </article>
+      <aside class="card reveal">
+        <h2 class="section-title">Ảnh thiệp</h2>
+        <img src="assets/images/thiep1.png" alt="Ảnh cưới demo"/>
+		<img src="assets/images/thiep2.png" alt="Ảnh cưới demo"/>
+      </aside>
+    </section>
+
+    <section class="card reveal" id="timeline" style="margin-top:20px">
+      <h2 class="section-title">Timeline</h2>
+      <div class="timeline">
+        <div class="step"><div class="block"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M12 7v6l4 2"/></svg></div><div><strong>08:00</strong><br/>Lễ thành hôn</div></div></div>
+        <div class="step"><div class="block"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 7h4l2-2h4l2 2h4v12H4z"/><circle cx="12" cy="13" r="4"/></svg></div><div><strong>10:30</strong><br/>Check-in & chụp hình</div></div></div>
+        <div class="step"><div class="block"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 10h18v9H3z"/><path d="M7 10V7h10v3"/></svg></div><div><strong>17:30</strong><br/>Khai tiệc</div></div></div>
+      </div>
+    </section>
+
+    <section class="card reveal" id="our-story" style="margin-top:20px">
+      <h2 class="section-title">Câu chuyện của chúng tôi</h2>
+      <div class="story-list">
+        <article class="story-item">
+          <h3 class="story-title">Bắt đầu từ lớp tiếng Anh</h3>
+          <p class="story-text">Chúng tôi gặp nhau trong một lớp học tiếng Anh. Hai người xa lạ, một bức ảnh cuối khóa vào ngày <strong>12/11/2017</strong>… rồi không liên lạc nữa.</p>
+          <img class="story-image" src="assets/images/story1.png" alt="Bắt đầu từ lớp tiếng Anh">
+        </article>
+        <article class="story-item">
+          <h3 class="story-title">Duyên số sau 6 năm</h3>
+          <p class="story-text">Sáu năm sau, cô ấy vào công ty nơi tôi đang làm việc. Đúng ngày <strong>12/11/2023</strong>, chúng tôi chính thức trở thành một đôi.</p>
+          <img class="story-image" src="assets/images/story2.jpeg" alt="Duyên số sau 6 năm">
+        </article>
+        <article class="story-item">
+          <h3 class="story-title">Plot twist thú vị</h3>
+          <p class="story-text">Sếp hiện tại của cô ấy cũng là người học chung lớp tiếng Anh và có mặt trong bức ảnh cuối khóa. Định mệnh đúng là biết cách sắp đặt!</p>
+          <img class="story-image" src="assets/images/story3.png" alt="Plot twist thú vị">
+        </article>
+        <article class="story-item">
+          <h3 class="story-title">Lời cầu hôn</h3>
+          <p class="story-text">Sau tất cả, tôi quỳ xuống, trao chiếc nhẫn và lời hứa đi hết cuộc đời này bên nhau. Cô ấy đã nói: <strong>Đồng ý!</strong></p>
+          <img class="story-image" src="assets/images/story4.png" alt="Lời cầu hôn">
+        </article>
+      </div>
+    </section>
+
+    <section class="card reveal" id="map" style="margin-top:20px">
+      <h2 class="section-title">Chỉ đường</h2>
+      <iframe class="map" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1959.4087830439328!2d106.68633333889277!3d10.825269147331595!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x317528f0ca02fed3%3A0xf31aedb8b09c47da!2zVHJ1bmcgVMOibSBI4buZaSBOZ2jhu4sgJiBUacOqzKNjIEPGsMahzIFpIEx1eHVyeSBQYWxhY2U!5e0!3m2!1svi!2s!4v1767597819469!5m2!1svi!2s" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+    </section>
+
+    <section class="card reveal" id="calendar-sec" style="margin-top:20px">
+      <h2 class="section-title">Lịch tháng 01/2026</h2>
+      <div id="calendar" class="calendar" aria-label="Lịch tháng"></div>
+    </section>
+
+    <section class="card reveal" id="rsvp" style="margin-top:20px">
+      <h2 class="section-title">Xác nhận tham dự (RSVP)</h2>
+      <p class="section-sub">Bạn có thể RSVP bằng email hoặc Google Form.</p>
+      <form action="mailto:lcaothu92@gmail.com?subject=RSVP%20Wedding" method="post" enctype="text/plain">
+        <div class="row">
+          <div>
+            <label for="name">Họ và tên</label>
+            <input id="name" name="name" type="text" required />
+          </div>
+          <div>
+            <label for="attend">Bạn sẽ tham dự?</label>
+            <select id="attend" name="attend" required>
+              <option value="yes">Có, tôi sẽ tham dự</option>
+              <option value="no">Rất tiếc, tôi không thể tham dự</option>
+            </select>
+          </div>
+        </div>
+        <div class="row">
+          <div>
+            <label for="qty">Số lượng người tham dự</label>
+            <input id="qty" name="qty" type="number" min="1" max="10" value="1" />
+          </div>
+          <div>
+            <label for="phone">Số điện thoại</label>
+            <input id="phone" name="phone" type="tel" placeholder="09xxxxxxxx" />
+          </div>
+        </div>
+        <label for="note">Ghi chú</label>
+        <textarea id="note" name="note" placeholder="Ví dụ: 2 người lớn, 1 trẻ em; dị ứng thực phẩm…"></textarea>
+        <button class="btn" type="submit">Gửi xác nhận qua Email</button>
+      </form>
+      <div style="margin-top:14px">
+        <a class="btn ghost" href="https://docs.google.com/forms/d/e/1FAIpQLSdKcwj_KR1qs11EvkebkQ5HutsykOdzQHpw38BZuFt5x0piDw/viewform?usp=header" id="google-form-link" target="_blank" rel="noopener">RSVP qua Google Form</a>
+        <p class="section-sub">*Sau khi bạn tạo Google Form, dán link vào thuộc tính href của nút này.</p>
+      </div>
+    </section>
+
+    <footer class="reveal">
+      <p>Cảm ơn bạn đã dành tình cảm cho chúng mình!</p>
+    </footer>
+  </div>
+
+  <div class="page-transition" id="page-transition"></div>
+  <script src="js/main.js"></script>
+</body>
+</html>

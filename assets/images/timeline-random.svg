@@ -1,0 +1,22 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600">
+  <defs>
+    <linearGradient id="g" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#ffeada"/>
+      <stop offset="1" stop-color="#fff"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="600" fill="url(#g)"/>
+  <g fill="#b28a68" stroke="#b28a68" stroke-width="4" opacity="0.8">
+    <circle cx="200" cy="320" r="22"/>
+    <circle cx="600" cy="280" r="22"/>
+    <circle cx="980" cy="340" r="22"/>
+    <line x1="222" y1="320" x2="578" y2="280"/>
+    <line x1="622" y1="280" x2="958" y2="340"/>
+  </g>
+  <g font-family="'Quicksand', Arial" fill="#333" font-size="30" text-anchor="middle">
+    <text x="200" y="250">Gặp gỡ</text>
+    <text x="600" y="210">Hẹn hò</text>
+    <text x="980" y="270">Cầu hôn</text>
+  </g>
+</svg>

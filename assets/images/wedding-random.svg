@@ -1,0 +1,16 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800">
+  <defs>
+    <radialGradient id="rg" cx="50%" cy="45%" r="70%">
+      <stop offset="0" stop-color="#fff"/>
+      <stop offset="1" stop-color="#f7f5f2"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#rg)"/>
+  <rect x="120" y="100" width="960" height="600" rx="26" fill="#ffffff" stroke="#e6dfd6"/>
+  <g transform="translate(210,180)">
+    <rect width="780" height="420" rx="18" fill="#faf3eb" stroke="#f0e5da"/>
+    <text x="390" y="210" font-size="52" text-anchor="middle" fill="#b28a68" font-family="'Playfair Display', serif">Ảnh cưới demo</text>
+  </g>
+  <text x="600" y="740" font-size="26" text-anchor="middle" fill="#777" font-family="'Quicksand', Arial">Thay bằng ảnh cưới thật sau</text>
+</svg>
